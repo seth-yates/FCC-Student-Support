@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fresno City College - Student Support Services Directory</title>
+    <style>
+        :root {
+            --fcc-red: #8B0000;
+            --fcc-dark-red: #660000;
+            --fcc-gold: #D4AF37;
+            --bg-gray: #f8f9fa;
+            --card-border: #e2e8f0;
+            --text-main: #2d3748;
+            --text-muted: #4a5568;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-main);
+            background-color: var(--bg-gray);
+            padding-bottom: 60px;
+        }
+
+        header {
+            background-color: var(--fcc-red);
+            color: white;
+            text-align: center;
+            padding: 2.5rem 1rem;
+            border-bottom: 5px solid var(--fcc-gold);
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Banner Box */
+        .start-here-banner {
+            background: #ffffff;
+            border: 3px solid var(--fcc-red);
+            border-radius: 12px;
+            padding: 2rem;
+            margin: 2rem 0 3rem 0;
+            text-align: center;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            position: relative;
+        }
+
+        .badge {
+            background-color: var(--fcc-gold);
+            color: #000;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            padding: 4px 12px;
+            border-radius: 20px;
+            display: inline-block;
+            margin-bottom: 1rem;
+        }
+
+        .start-here-banner h2 {
+            color: var(--fcc-red);
+            font-size: 1.8rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .start-here-banner p {
+            font-size: 1.05rem;
+            color: var(--text-muted);
+            max-width: 800px;
+            margin: 0 auto 1.5rem auto;
+        }
+
+        .btn-primary {
+            display: inline-block;
+            background-color: var(--fcc-red);
+            color: white;
+            font-size: 1.25rem;
+            font-weight: bold;
+            padding: 16px 32px;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: all 0.2s ease-in-out;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--fcc-dark-red);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+        }
+
+        .category-title {
+            color: var(--fcc-red);
+            font-size: 1.6rem;
+            border-bottom: 2px solid var(--fcc-red);
+            padding-bottom: 0.5rem;
+            margin: 2.5rem 0 1.5rem 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            border: 1px solid var(--card-border);
+            border-radius: 8px;
+            padding: 1.25rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: border-color 0.2s, box-shadow 0.2s;
+        }
+
+        .card:hover {
+            border-color: var(--fcc-red);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+
+        .card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 1.25rem;
+            flex-grow: 1;
+        }
+
+        .card a.link-btn {
+            color: var(--fcc-red);
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .card a.link-btn:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 4rem;
+            padding-top: 2rem;
+            border-top: 1px solid var(--card-border);
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Fresno City College Support Directory</h1>
+            <p>Comprehensive academic, technology, and life-support resources for FCC students.</p>
+        </div>
+    </header>
+
+    <div class="container">
+
+        <!-- PROMINENT STEP 1 PROMPT & FORM BUTTON -->
+        <section class="start-here-banner">
+            <span class="badge">Recommended First Step</span>
+            <h2>Step 1: Start With the Basic Needs Support Request</h2>
+            <p>
+                Are you facing challenges with housing, food, transportation, technology, or financial emergencies? 
+                <strong>Before exploring the individual resources below</strong>, please fill out the Basic Needs Student Support Request Form. 
+                A campus counselor will review your request and connect you directly with specialized programs and emergency assistance.
+            </p>
+            <a href="https://www.fresnocitycollege.edu/student-services/basic-needs/index.html" class="btn-primary" target="_blank" rel="noopener">
+                📋 Access Basic Needs Request Form
+            </a>
+        </section>
+
+        <!-- CATEGORY 1: OUTSIDE SCHOOL LIFE & BASIC NEEDS -->
+        <h2 class="category-title">🏠 Outside of School & Basic Needs Support</h2>
+        <div class="grid">
+            <div class="card">
+                <div>
+                    <h3>Basic Needs Center</h3>
+                    <p>Central hub offering guidance and direct assistance for fundamental personal needs, emergency aid, and resource referrals.</p>
+                </div>
+                <a class="link-btn" href="https://www.fresnocitycollege.edu/student-services/basic-needs/index.html" target="_blank" rel="noopener">Visit Basic Needs Center &rarr;</a>
+            </div>
+
+            <div class="card">
+                <div>
+                    <h3>Housing Support</h3>
+                    <p>Assistance for housing insecurity, including the Ram Housing Program, emergency shelter referrals, and long-term rental support.</p>
+                </div>
+                <a class="link-btn" href="https://www.fresnocitycollege.edu/student-services/basic-needs/housing.html" target="_blank" rel="noopener">Explore Housing Assistance &rarr;</a>
+            </div>
+
+            <div class="card">
+                <div>
+                    <h3>Ram Pantry (Food Assistance)</h3>
+                    <p>Free food pantry providing fresh produce, non-perishable goods, and toiletries to currently enrolled students in need.</p>
+                </div>
+                <a class="link-btn" href="https://www.fresnocitycollege.edu/campus-life/ram-pantry.html" target="_blank" rel="noopener">Visit Ram Pantry &rarr;</a>
+            </div>
+
+            <div class="card">
+                <div>
+                    <h3>Transportation Services</h3>
+                    <p>Information on local transit options, bus pass assistance (FAX bus system), parking permits, and emergency transit support.</p>
+                </div>
+                <a class="link-btn" href="https://www.fresnocitycollege.edu/student-services/basic-needs/transportation.html" target="_blank" rel="noopener">View Transportation Info &rarr;</a>
+            </div>
+
+            <div class="card">
+                <div>
+                    <h3>Child Development Center</h3>
+                    <p>On-campus early care and educational programs for young children, offering childcare support for student parents.</p>
+                </div>
+                <a class="link-btn" href="https://www.fresnocitycollege.edu/student-services/child-development-center.html" target="_blank" rel="noopener">Learn About Childcare &rarr;</a>
+            </div>
+
+            <div class="card">
+                <div>
+                    <h3>Psychological & Health Services</h3>
+                    <p>Confidential mental health counseling, crisis intervention, personal wellness visits, and physical health resources.</p>
+                </div>
+                <a class="link-btn" href="https://www.fresnocitycollege.edu/campus-life/health-and-wellness/index.html" target="_blank" rel="noopener">Access Health & Counseling &rarr;</a>
+            </div>
+        </div>
+
+        <!-- CATEGORY 2: ACADEMIC SUPPORT -->
+        <h2 class="category-title">📚 Academic Support Services</h2>
+        <div class="grid">
+            <div class="card">
+                <div>
+                    <h3>Counseling Services</h3>
+                    <p>Academic advising, career path planning, student educational plans (SEPs), and major exploration with assigned pathway counselors.</p>
+                </div>
+                <a class="link-btn" href="https://www.fresnocitycollege.edu/academics/counseling/counseling/index.html" target="_blank" rel="noopener">Schedule Counseling &rarr;</a>
+            </div>
+
+            <div class="card">
+                <div>
+                    <h3>Tutorial Services & Centers</h3>
+                    <p>Free peer tutoring in various subjects, drop-in study support, group sessions, and specialized math & writing help.</p>
+                </div>
+                <a class="link-btn" href="https://www.fresnocitycollege.edu/academics/tutoring/index.html" target="_blank" rel="noopener">Find Tutoring &rarr;</a>
+            </div>
+
+            <div class="card">
+                <div>
+                    <h3>Disabled Students Programs & Services (DSPS)</h3>
+                    <p>Academic accommodations, assistive technologies, sign language interpreters, and specialized support for students with disabilities.</p>
+                </div>
+                <a class="link-btn" href="https://www.fresnocitycollege.edu/student-services/dsps/index.html" target="_blank" rel="noopener">Connect with DSPS &rarr;</a>
+            </div>
+
+            <div class="card">
+                <div>
+                    <h3>Library & Learning Resources</h3>
+                    <p>Access to physical books, online research databases, quiet study spaces, course reserves, and research librarian assistance.</p>
+                </div>
+                <a class="link-btn" href="https://www.fresnocitycollege.edu/academics/library/index.html" target="_blank" rel="noopener">Explore Library Services &rarr;</a>
+            </div>
+
+            <div class="card">
+                <div>
+                    <h3>EOPS & CARE Programs</h3>
+                    <p>Extended Opportunity Programs & Services offering extra counseling, book grants, and academic support for low-income or disadvantaged students.</p>
+                </div>
+                <a class="link-btn" href="https://www.fresnocitycollege.edu/student-services/eops/index.html" target="_blank" rel="noopener">Apply for EOPS &rarr;</a>
+            </div>
+        </div>
+
+        <!-- CATEGORY 3: TECHNOLOGY SUPPORT -->
+        <h2 class="category-title">💻 Technology Support Services</h2>
+        <div class="grid">
+            <div class="card">
+                <div>
+                    <h3>Technology Help Desk & Support</h3>
+                    <p>Technical troubleshooting for MyPortal, Canvas, student email, WiFi, password resets, and overall tech assistance.</p>
+                </div>
+                <a class="link-btn" href="https://www.fresnocitycollege.edu/campus-life/technology-help.html" target="_blank" rel="noopener">Get Tech Support &rarr;</a>
+            </div>
+
+            <div class="card">
+                <div>
+                    <h3>Campus Wi-Fi & Account Access</h3>
+                    <p>Guides and instructions on how to connect your personal devices to the free SCWIFI network across all campus locations.</p>
+                </div>
+                <a class="link-btn" href="https://support.scccd.edu/TDClient/259/ssscc/KB/Article/2402/How-To-Access-Wi-Fi-On-Any-SCCCD-Campus-Students" target="_blank" rel="noopener">Wi-Fi Connection Guide &rarr;</a>
+            </div>
+
+            <div class="card">
+                <div>
+                    <h3>Laptop & Hotspot Loans</h3>
+                    <p>Technology loans for students requiring internet access or computing equipment to complete their course material.</p>
+                </div>
+                <a class="link-btn" href="https://www.fresnocitycollege.edu/student-services/basic-needs/technology.html" target="_blank" rel="noopener">Request Tech Loans &rarr;</a>
+            </div>
+        </div>
+
+        <footer>
+            <p>Fresno City College • 1101 E. University Ave, Fresno, CA 93741 • (559) 442-8200</p>
+            <p style="margin-top: 5px; font-size: 0.8rem;">All links direct to official www.fresnocitycollege.edu resources.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
